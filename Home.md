@@ -14,7 +14,7 @@ The plugin is written to be installed via Roam Depot. **It is not currently publ
 ## Overleaf integration
 
 The plugin offers a one-click export to [Overleaf](https://www.overleaf.com), a free online collaborative LaTeX editor.
-Note that any figures or bibliography files will then have to be uploaded to Overleaf separately, as this currently cannot be done automatically.
+Note that any figures or bibliography files will then have to be uploaded to Overleaf separately, as this currently cannot be done automatically via [the API](https://www.overleaf.com/devs).
 
 ## zoteroRoam integration
 
