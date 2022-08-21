@@ -7,8 +7,7 @@ This plugin is written to enable easy, clean exports from Roam to LaTeX. It aims
 
 The plugin is written to be installed via Roam Depot. **It is not currently published**, but in the meantime you can install it manually by following these steps:
 - go to the [Releases page](https://github.com/alixlahuec/latex-roam/releases)
-- download the `.zip` file for the latest release, and unzip it
-- make sure that `extension.js` and `extension.css` are located in the same folder
+- download the `.zip` file for the latest release, and unzip it to the folder of your choice
 - in your Roam settings, enable developer mode for Roam Depot, and load the plugin locally by selecting the folder from the step above
 
 ## Overleaf integration
